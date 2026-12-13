@@ -2,7 +2,7 @@
 
 **Español** · [English](#english)
 
-> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos#python).
+> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos/python/1).
 
 Veinte lecciones prácticas de Python en VS Code: variables, tipos, colecciones, funciones, POO, pandas, matplotlib, seaborn, web scraping, bases de datos, Flask, Celery, cuadernos, depuración y pruebas.
 
@@ -12,7 +12,7 @@ Veinte lecciones prácticas de Python en VS Code: variables, tipos, colecciones,
 
 ## English
 
-> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses#python).
+> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses/python/1).
 
 Twenty hands-on Python lessons in VS Code: variables, types, collections, functions, OOP, pandas, matplotlib, seaborn, web scraping, databases, Flask, Celery, notebooks, debugging and testing.
 

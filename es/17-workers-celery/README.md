@@ -4,7 +4,8 @@
 
 ```bash
 python 17-workers-celery/main.py
-cd 17-workers-celery && python run_eager.py
+cd 17-workers-celery
+python run_eager.py
 ```
 
 ## Para practicar
