@@ -1,6 +1,6 @@
 # Python en VS Code, desde cero
 
-> 🎬 Los videos de los cursos los encuentras en [Skillshore.co](https://skillshore.co).
+> 🎬 Los videos del curso «Python desde cero» los encuentras en [Skillshore.co](https://skillshore.co/cursos#python).
 
 Veinte lecciones prácticas, cada una en su carpeta con un `main.py` (o archivos propios) y un `README.md` con ejercicios.
 

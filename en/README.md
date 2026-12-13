@@ -1,6 +1,6 @@
 # Python in VS Code, from scratch
 
-> 🎬 You can find the course videos at [Skillshore.co](https://skillshore.co).
+> 🎬 You can find the videos of the course “Python from scratch” at [Skillshore.co](https://skillshore.co/en/courses#python).
 
 Twenty hands-on lessons, each in its own folder with a `main.py` (or its own files) and a `README.md` with exercises.
 
