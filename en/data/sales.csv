@@ -1,0 +1,49 @@
+date,city,product,quantity,unit_price
+2026-11-01,Medellín,Latte,4,6500
+2026-11-01,Cali,Espresso,1,4500
+2026-11-02,Cali,Espresso,3,4500
+2026-11-02,Cali,Espresso,5,4500
+2026-11-03,Bogotá,Espresso,1,4500
+2026-11-03,Medellín,Croissant,1,5000
+2026-11-04,Bogotá,Espresso,5,4500
+2026-11-04,Medellín,Espresso,5,4500
+2026-11-05,Bogotá,Latte,5,6500
+2026-11-05,Bogotá,Brownie,5,5500
+2026-11-06,Medellín,Espresso,2,4500
+2026-11-06,Bogotá,Brownie,2,5500
+2026-11-07,Medellín,Croissant,2,5000
+2026-11-07,Cali,Espresso,5,4500
+2026-11-08,Medellín,Brownie,2,5500
+2026-11-08,Bogotá,Brownie,5,5500
+2026-11-09,Cali,Latte,3,6500
+2026-11-09,Bogotá,Brownie,1,5500
+2026-11-10,Cali,Espresso,5,4500
+2026-11-10,Bogotá,Croissant,5,5000
+2026-11-11,Medellín,Cold Brew,4,7000
+2026-11-11,Cali,Croissant,3,5000
+2026-11-12,Medellín,Latte,2,6500
+2026-11-12,Cali,Latte,1,6500
+2026-11-13,Cali,Cold Brew,5,7000
+2026-11-13,Medellín,Cold Brew,4,7000
+2026-11-14,Medellín,Brownie,1,5500
+2026-11-14,Bogotá,Brownie,4,5500
+2026-11-15,Bogotá,Cold Brew,2,7000
+2026-11-15,Medellín,Croissant,1,5000
+2026-11-16,Cali,Espresso,5,4500
+2026-11-16,Cali,Cold Brew,3,7000
+2026-11-17,Cali,Cold Brew,5,7000
+2026-11-17,Medellín,Brownie,4,5500
+2026-11-18,Bogotá,Espresso,3,4500
+2026-11-18,Medellín,Mug,1,25000
+2026-11-19,Bogotá,Mug,3,25000
+2026-11-19,Cali,Brownie,4,5500
+2026-11-20,Medellín,Mug,4,25000
+2026-11-20,Cali,Cold Brew,1,7000
+2026-11-21,Medellín,Cold Brew,2,7000
+2026-11-21,Cali,Espresso,4,4500
+2026-11-22,Bogotá,Latte,3,6500
+2026-11-22,Bogotá,Mug,2,25000
+2026-11-23,Medellín,Croissant,4,5000
+2026-11-23,Bogotá,Latte,4,6500
+2026-11-24,Medellín,Brownie,3,5500
+2026-11-24,Bogotá,Croissant,5,5000
