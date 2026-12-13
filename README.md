@@ -2,6 +2,8 @@
 
 **Español** · [English](#english)
 
+> 🎬 Los videos de los cursos los encuentras en [Skillshore.co](https://skillshore.co).
+
 Veinte lecciones prácticas de Python en VS Code: variables, tipos, colecciones, funciones, POO, pandas, matplotlib, seaborn, web scraping, bases de datos, Flask, Celery, cuadernos, depuración y pruebas.
 
 - Empieza por [`es/README.md`](es/README.md).
@@ -9,6 +11,8 @@ Veinte lecciones prácticas de Python en VS Code: variables, tipos, colecciones,
 - Licencia MIT. Material de práctica de [Skillshore](https://skillshore.co), por NOVAINTEGRA SAS.
 
 ## English
+
+> 🎬 You can find the course videos at [Skillshore.co](https://skillshore.co).
 
 Twenty hands-on Python lessons in VS Code: variables, types, collections, functions, OOP, pandas, matplotlib, seaborn, web scraping, databases, Flask, Celery, notebooks, debugging and testing.
 
