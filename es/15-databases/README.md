@@ -1,6 +1,6 @@
 # Lección 15: bases de datos
 
-Usas SQLite (incluido en Python) para consultar, insertar y manejar transacciones con parámetros. Incluye ejemplos de MySQL (`mysql_example.py`) y SQL Server (`mssql_example.py`) que usan las bases del repositorio de SQL.
+Usas SQLite (incluido en Python) para consultar, insertar y manejar transacciones con parámetros. Incluye ejemplos de MySQL o MariaDB (`mysql_example.py`) y SQL Server (`mssql_example.py`) que usan las bases del repositorio de SQL.
 
 ```bash
 python 15-databases/main.py

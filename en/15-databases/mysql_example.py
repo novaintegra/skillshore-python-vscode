@@ -1,4 +1,4 @@
-# MySQL with PyMySQL. Needs a MySQL server and: pip install -r requirements-db.txt
+# MySQL or MariaDB with PyMySQL (the same code works for both). Needs a MySQL or MariaDB server and: pip install -r requirements-db.txt
 # Not tested against a real server in this repository. Credentials come from the environment (.env), never from code.
 import os
 import pymysql
